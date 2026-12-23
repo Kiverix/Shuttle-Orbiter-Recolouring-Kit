@@ -17,6 +17,8 @@ Each affected part now has a **Recolor** switch row in the editor with multiple 
 
 Each option can be used at the same time.
 
+Disclaimer: No AI was used in the creation of assets found in this mod, however i did use AI to learn how TU works & how to implement TU pacthes
+
 <img width="2560" height="1440" alt="20261010132317_1" src="https://github.com/user-attachments/assets/30db1fd8-2256-4f0d-a687-5b5736d3c8e1" />
 <img width="2560" height="1440" alt="20261008211119_1" src="https://github.com/user-attachments/assets/dab90f19-d50d-4ed3-bcc4-a7b3b37bbf22" />
 <img width="2560" height="1440" alt="20261010132724_1" src="https://github.com/user-attachments/assets/eb35b06a-8264-4c58-9ab5-9409aefc20a0" />
